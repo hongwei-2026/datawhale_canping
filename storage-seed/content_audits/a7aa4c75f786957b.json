@@ -1,0 +1,27 @@
+{
+  "file_name": "北航学院教学规范性文件-教学大纲-B1B021150电子设计基础训练-2025春.pdf",
+  "path": "D:\\datawhale\\实验资料_extracted\\电子设计基础训练\\北航学院教学规范性文件-教学大纲-B1B021150电子设计基础训练-2025春.pdf",
+  "extract": {
+    "path": "D:\\datawhale\\实验资料_extracted\\电子设计基础训练\\北航学院教学规范性文件-教学大纲-B1B021150电子设计基础训练-2025春.pdf",
+    "file_name": "北航学院教学规范性文件-教学大纲-B1B021150电子设计基础训练-2025春.pdf",
+    "chars": 7854,
+    "pages": 8,
+    "method": "pypdf",
+    "truncated": false,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 80,
+    "fluff_hits": 0,
+    "concrete_hits": 26,
+    "flags": [],
+    "file_name": "北航学院教学规范性文件-教学大纲-B1B021150电子设计基础训练-2025春.pdf"
+  },
+  "ai": null,
+  "final_substance_score": 80,
+  "verdict": "仅启发式",
+  "red_flags": [],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

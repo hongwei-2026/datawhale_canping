@@ -1,0 +1,27 @@
+{
+  "file_name": "第10章_数字调制与解调.pdf",
+  "path": "D:\\datawhale\\实验资料_extracted\\通信基础实验\\实验指导书\\第10章_数字调制与解调.pdf",
+  "extract": {
+    "path": "D:\\datawhale\\实验资料_extracted\\通信基础实验\\实验指导书\\第10章_数字调制与解调.pdf",
+    "file_name": "第10章_数字调制与解调.pdf",
+    "chars": 15391,
+    "pages": 21,
+    "method": "pypdf",
+    "truncated": true,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 80,
+    "fluff_hits": 0,
+    "concrete_hits": 53,
+    "flags": [],
+    "file_name": "第10章_数字调制与解调.pdf"
+  },
+  "ai": null,
+  "final_substance_score": 80,
+  "verdict": "仅启发式",
+  "red_flags": [],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

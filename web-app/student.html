@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>学生端 · 工程教育认证支撑系统</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Han+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=tea-44" />
+</head>
+<body>
+  <div class="app">
+    <header class="top top-accred">
+      <div class="brand-block">
+        <p class="eyebrow">学生端 · 选课学生</p>
+        <h1>学习与提交</h1>
+        <p class="brand-sub">本学期作业 · 统一实验报告模板 · 使用说明</p>
+      </div>
+      <div class="top-meta" id="userBox">校验登录…</div>
+    </header>
+
+    <nav class="tabs" id="tabs">
+      <button type="button" class="tab active" data-mode="assignments">实验 / 作业</button>
+      <button type="button" class="tab" data-mode="handbook">使用说明</button>
+    </nav>
+
+    <div class="workspace solo" id="workspace">
+      <main class="main" id="main" style="grid-column:1/-1"><p class="muted">加载中…</p></main>
+    </div>
+  </div>
+
+  <button type="button" class="agent-fab" id="agentFab" title="学习助手">助</button>
+  <div class="agent-panel" id="agentPanel">
+    <header class="agent-head">
+      <div>
+        <strong>学习助手</strong>
+        <span class="muted" id="agentCtxLabel">说明可框选引用；作业问题也可问</span>
+      </div>
+      <button type="button" class="btn tip" id="agentClose" aria-label="收起">收起</button>
+    </header>
+    <div class="agent-refs" id="agentRefs"><span class="muted">未选择引用 — 打开「引用/框选模式」可连续多选</span></div>
+    <div class="agent-tools">
+      <button type="button" class="btn tip" id="agentBoxMode">引用/框选模式</button>
+      <button type="button" class="btn tip" id="agentClearRefs">清除引用</button>
+    </div>
+    <div class="agent-msgs" id="agentMsgs"></div>
+    <div class="agent-quick" id="agentQuick"></div>
+    <form class="agent-input" id="agentForm">
+      <input id="agentInput" type="text" placeholder="基于已选内容提问…" autocomplete="off" />
+      <button type="submit" class="btn primary">发送</button>
+    </form>
+  </div>
+  <div id="agentMarquee" class="agent-marquee"></div>
+
+  <script src="/auth.js?v=auth-1"></script>
+  <script src="/handbook.js?v=hb-3"></script>
+  <script src="/student.js?v=student-15"></script>
+</body>
+</html>

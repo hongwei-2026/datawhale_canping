@@ -1,0 +1,47 @@
+{
+  "version": "CEEAA-2024",
+  "terms": [
+    {
+      "term_id": "T01",
+      "name": "培养目标",
+      "name_en": "educational objectives",
+      "definition": "体现对学生在毕业后5年左右预期达到的职业胜任力的总体描述。"
+    },
+    {
+      "term_id": "T02",
+      "name": "毕业要求",
+      "name_en": "graduate outcomes",
+      "definition": "对学生毕业时应该具备的知识、能力和素养的具体描述。"
+    },
+    {
+      "term_id": "T03",
+      "name": "评估",
+      "name_en": "assessment",
+      "definition": "确定、收集和准备各类文件、数据和证据材料，为评价提供依据的过程。"
+    },
+    {
+      "term_id": "T04",
+      "name": "评价",
+      "name_en": "evaluation",
+      "definition": "对评估过程中所收集到的资料和证据进行解释，并给出明确结论的过程。评价结果是提出相应改进措施的依据。"
+    },
+    {
+      "term_id": "T05",
+      "name": "机制",
+      "name_en": "mechanism",
+      "definition": "针对特定目的而制定的一套规范的处理流程和实施机构。"
+    },
+    {
+      "term_id": "T06",
+      "name": "复杂工程问题",
+      "name_en": "complex engineering problem",
+      "definition": "必须具备特征(1)，并同时具备特征(2)-(7)中的部分或全部。详见《工程教育认证标准（2024版）》3.6。"
+    },
+    {
+      "term_id": "T07",
+      "name": "计算",
+      "name_en": "computing",
+      "definition": "运用计算机解决复杂工程问题所需的相关知识和能力。含计算思维，服务数字技术与人工智能环境适应性。"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": "CEEAA-2024",
+  "evidence_types": [
+    {"evidence_code": "E-1.1", "name": "生源状态和发展趋势分析报告", "bind_clauses": ["4.1.1"], "required_level": "建议"},
+    {"evidence_code": "E-1.2", "name": "专业任课教师指导服务效果评价报告", "bind_clauses": ["4.1.2", "4.5.3"], "required_level": "建议"},
+    {"evidence_code": "E-1.3", "name": "学生学习体验与成效评价报告", "bind_clauses": ["4.1.3"], "required_level": "建议"},
+    {"evidence_code": "E-2.1", "name": "与专业相关的社会经济发展需求调研分析报告", "bind_clauses": ["4.2.1"], "required_level": "建议"},
+    {"evidence_code": "E-2.2", "name": "培养目标合理性评价报告", "bind_clauses": ["4.2.2"], "required_level": "建议"},
+    {"evidence_code": "E-3.0", "name": "毕业要求合理性评价报告", "bind_clauses": ["4.3"], "required_level": "必备"},
+    {"evidence_code": "E-4.1", "name": "课程体系合理性评价报告", "bind_clauses": ["4.4.1", "4.7.1"], "required_level": "必备"},
+    {"evidence_code": "E-5.1", "name": "教师数量和结构对教学需求的合理性评价报告", "bind_clauses": ["4.5.1"], "required_level": "建议"},
+    {"evidence_code": "E-5.2", "name": "教师教学满意度评价报告", "bind_clauses": ["4.5.2"], "required_level": "建议"},
+    {"evidence_code": "E-6.1", "name": "专业配备的实验室及设备、实习和实训基地评价报告", "bind_clauses": ["4.6.1"], "required_level": "必备"},
+    {"evidence_code": "E-6.2", "name": "必要的学习条件和基础设施评价报告", "bind_clauses": ["4.6.2"], "required_level": "建议"},
+    {"evidence_code": "E-6.3", "name": "教学经费对教学需求的满足度评价报告", "bind_clauses": ["4.6.3"], "required_level": "建议"},
+    {"evidence_code": "E-6.4", "name": "教师队伍建设和专业发展调研报告", "bind_clauses": ["4.6.4"], "required_level": "建议"},
+    {"evidence_code": "E-7.1b", "name": "本学年课程目标达成情况评价报告", "bind_clauses": ["4.7.1"], "required_level": "必备"},
+    {"evidence_code": "E-7.1c", "name": "毕业要求达成情况评价报告", "bind_clauses": ["4.7.1"], "required_level": "必备"},
+    {"evidence_code": "E-7.2", "name": "毕业生职业发展状态跟踪评价报告", "bind_clauses": ["4.7.2"], "required_level": "建议"},
+    {"evidence_code": "E-CI", "name": "本专业持续改进报告", "bind_clauses": ["4.7.1", "4.7.2"], "required_level": "建议"},
+    {"evidence_code": "E-LAB-GUIDE", "name": "实验指导书/实验项目说明书", "bind_clauses": ["4.3.4", "4.4.4"], "required_level": "必备"},
+    {"evidence_code": "E-LAB-DATA", "name": "数据采集与分析说明", "bind_clauses": ["4.3.4"], "required_level": "建议"},
+    {"evidence_code": "E-TOOL", "name": "仪器/软件/仿真工具清单", "bind_clauses": ["4.3.5", "4.6.2"], "required_level": "必备"},
+    {"evidence_code": "E-SAFETY", "name": "实验室安全管理制度", "bind_clauses": ["4.6.1"], "required_level": "必备"},
+    {"evidence_code": "E-ASSIGN", "name": "学生实验报告/过程性作业", "bind_clauses": ["4.1.3", "4.7.1"], "required_level": "建议"}
+  ]
+}

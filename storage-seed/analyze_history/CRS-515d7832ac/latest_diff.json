@@ -1,0 +1,290 @@
+{
+  "before_id": "CRS-515d7832ac_20260723T055525Z_pre_supplement",
+  "after_id": "CRS-515d7832ac_20260723T055525Z_post_supplement",
+  "course_id": "CRS-515d7832ac",
+  "course_name": "单片机基础",
+  "attainment": {
+    "before": 92.0,
+    "after": 70.7,
+    "delta": -21.3
+  },
+  "verdict": {
+    "before": "局部可支撑",
+    "after": "局部可支撑"
+  },
+  "files": {
+    "added": [
+      "学生报告_形式主义空表无实测数据.pdf",
+      "实验总结_表观繁荣只有结论无过程.pdf"
+    ],
+    "removed": [],
+    "batch_accepted": [
+      "学生报告_形式主义空表无实测数据.pdf",
+      "实验总结_表观繁荣只有结论无过程.pdf"
+    ],
+    "batch_rejected": [
+      "课程建设_虚高总结表观繁荣.pdf"
+    ]
+  },
+  "clause_deltas": [
+    {
+      "clause_id": "4.7.1",
+      "title": "教学过程质量监控与达成评价",
+      "before": 96.0,
+      "after": 38.0,
+      "delta": -58.0,
+      "direction": "down",
+      "before_level": "E2",
+      "after_level": "E1",
+      "related_files": [
+        "学生报告_形式主义空表无实测数据.pdf"
+      ],
+      "attribution": [
+        {
+          "file": "学生报告_形式主义空表无实测数据.pdf",
+          "effect": "down",
+          "note": "命中 4.7.1，但该条款分 -58.0，需复查内容质量"
+        }
+      ],
+      "why": "分数 -58.0；证据档 E2→E1，建议检查新增材料实质内容"
+    },
+    {
+      "clause_id": "4.1.3",
+      "title": "学习过程跟踪与形成性评价",
+      "before": 96.0,
+      "after": 50.0,
+      "delta": -46.0,
+      "direction": "down",
+      "before_level": "E2",
+      "after_level": "E1",
+      "related_files": [
+        "学生报告_形式主义空表无实测数据.pdf",
+        "实验总结_表观繁荣只有结论无过程.pdf"
+      ],
+      "attribution": [
+        {
+          "file": "学生报告_形式主义空表无实测数据.pdf",
+          "effect": "down",
+          "note": "命中 4.1.3，但该条款分 -46.0，需复查内容质量"
+        },
+        {
+          "file": "实验总结_表观繁荣只有结论无过程.pdf",
+          "effect": "down",
+          "note": "命中 4.1.3，但该条款分 -46.0，需复查内容质量"
+        }
+      ],
+      "why": "分数 -46.0；证据档 E2→E1，建议检查新增材料实质内容"
+    },
+    {
+      "clause_id": "4.3.4",
+      "title": "研究",
+      "before": 96.0,
+      "after": 50.0,
+      "delta": -46.0,
+      "direction": "down",
+      "before_level": "E2",
+      "after_level": "E1",
+      "related_files": [
+        "学生报告_形式主义空表无实测数据.pdf",
+        "实验总结_表观繁荣只有结论无过程.pdf"
+      ],
+      "attribution": [
+        {
+          "file": "学生报告_形式主义空表无实测数据.pdf",
+          "effect": "down",
+          "note": "命中 4.3.4，但该条款分 -46.0，需复查内容质量"
+        },
+        {
+          "file": "实验总结_表观繁荣只有结论无过程.pdf",
+          "effect": "down",
+          "note": "命中 4.3.4，但该条款分 -46.0，需复查内容质量"
+        }
+      ],
+      "why": "分数 -46.0；证据档 E2→E1，建议检查新增材料实质内容"
+    },
+    {
+      "clause_id": "4.4.4",
+      "title": "工程实践与毕业设计（论文）",
+      "before": 96.0,
+      "after": 92.0,
+      "delta": -4.0,
+      "direction": "down",
+      "before_level": "E2",
+      "after_level": "E2",
+      "related_files": [
+        "实验总结_表观繁荣只有结论无过程.pdf"
+      ],
+      "attribution": [
+        {
+          "file": "实验总结_表观繁荣只有结论无过程.pdf",
+          "effect": "down",
+          "note": "命中 4.4.4，但该条款分 -4.0，需复查内容质量"
+        }
+      ],
+      "why": "分数 -4.0；证据档 E2→E2，建议检查新增材料实质内容"
+    },
+    {
+      "clause_id": "4.3.5",
+      "title": "使用现代工具",
+      "before": 84.0,
+      "after": 84.0,
+      "delta": 0.0,
+      "direction": "flat",
+      "before_level": "E2",
+      "after_level": "E2",
+      "related_files": [
+        "实验总结_表观繁荣只有结论无过程.pdf"
+      ],
+      "attribution": [
+        {
+          "file": "实验总结_表观繁荣只有结论无过程.pdf",
+          "effect": "mapped",
+          "note": "已关联 4.3.5，但条款分未变（已有同类支撑，证据仍为 E2，新增文件未把等级推高，故分数持平）"
+        }
+      ],
+      "why": "已有同类支撑，证据仍为 E2，新增文件未把等级推高，故分数持平"
+    },
+    {
+      "clause_id": "4.6.1",
+      "title": "实验室及实习实训基地",
+      "before": 90.0,
+      "after": 90.0,
+      "delta": 0.0,
+      "direction": "flat",
+      "before_level": "E2",
+      "after_level": "E2",
+      "related_files": [],
+      "attribution": [],
+      "why": "本批材料未命中该条款"
+    }
+  ],
+  "file_impacts": [
+    {
+      "file": "学生报告_形式主义空表无实测数据.pdf",
+      "slot": "07_assignments",
+      "clause_id": null,
+      "hit_clauses": [
+        "4.1.3",
+        "4.3.4",
+        "4.7.1"
+      ],
+      "impacts": [
+        {
+          "clause_id": "4.1.3",
+          "delta": -46.0,
+          "direction": "down",
+          "before": 96.0,
+          "after": 50.0
+        },
+        {
+          "clause_id": "4.3.4",
+          "delta": -46.0,
+          "direction": "down",
+          "before": 96.0,
+          "after": 50.0
+        },
+        {
+          "clause_id": "4.7.1",
+          "delta": -58.0,
+          "direction": "down",
+          "before": 96.0,
+          "after": 38.0
+        }
+      ],
+      "net_delta": -150.0,
+      "overall": "down",
+      "explain": "拉分/需复查：4.1.3(-46.0)；4.3.4(-46.0)；4.7.1(-58.0)"
+    },
+    {
+      "file": "实验总结_表观繁荣只有结论无过程.pdf",
+      "slot": "04_experiments",
+      "clause_id": "4.4.4",
+      "hit_clauses": [
+        "4.1.3",
+        "4.3.4",
+        "4.3.5",
+        "4.4.4"
+      ],
+      "impacts": [
+        {
+          "clause_id": "4.1.3",
+          "delta": -46.0,
+          "direction": "down",
+          "before": 96.0,
+          "after": 50.0
+        },
+        {
+          "clause_id": "4.3.4",
+          "delta": -46.0,
+          "direction": "down",
+          "before": 96.0,
+          "after": 50.0
+        },
+        {
+          "clause_id": "4.3.5",
+          "delta": 0.0,
+          "direction": "flat",
+          "before": 84.0,
+          "after": 84.0
+        },
+        {
+          "clause_id": "4.4.4",
+          "delta": -4.0,
+          "direction": "down",
+          "before": 96.0,
+          "after": 92.0
+        }
+      ],
+      "net_delta": -96.0,
+      "overall": "down",
+      "explain": "拉分/需复查：4.1.3(-46.0)；4.3.4(-46.0)；4.4.4(-4.0)"
+    }
+  ],
+  "impact_matrix": {
+    "cols": [
+      "4.1.3",
+      "4.3.4",
+      "4.3.5",
+      "4.4.4",
+      "4.6.1",
+      "4.7.1"
+    ],
+    "rows": [
+      "学生报告_形式主义空表无实测数据.pdf",
+      "实验总结_表观繁荣只有结论无过程.pdf"
+    ],
+    "cells": {
+      "学生报告_形式主义空表无实测数据.pdf||4.1.3": "down",
+      "学生报告_形式主义空表无实测数据.pdf||4.3.4": "down",
+      "学生报告_形式主义空表无实测数据.pdf||4.7.1": "down",
+      "实验总结_表观繁荣只有结论无过程.pdf||4.1.3": "down",
+      "实验总结_表观繁荣只有结论无过程.pdf||4.3.4": "down",
+      "实验总结_表观繁荣只有结论无过程.pdf||4.3.5": "hit",
+      "实验总结_表观繁荣只有结论无过程.pdf||4.4.4": "down"
+    }
+  },
+  "likely_score_up_files": [],
+  "check_score_down_files": [
+    {
+      "file": "学生报告_形式主义空表无实测数据.pdf",
+      "clause_id": "4.1.3,4.3.4,4.7.1",
+      "delta": -150.0,
+      "note": "拉分/需复查：4.1.3(-46.0)；4.3.4(-46.0)；4.7.1(-58.0)"
+    },
+    {
+      "file": "实验总结_表观繁荣只有结论无过程.pdf",
+      "clause_id": "4.1.3,4.3.4,4.3.5",
+      "delta": -96.0,
+      "note": "拉分/需复查：4.1.3(-46.0)；4.3.4(-46.0)；4.4.4(-4.0)"
+    }
+  ],
+  "mapped_no_score_change": [],
+  "changed_clause_count": 4,
+  "legend": {
+    "up": "该文件命中的条款分数上升",
+    "down": "该文件命中的条款分数下降（需复查）",
+    "hit": "文件已关联该条款，但分数未变",
+    "bar": "双条对比：浅色=导入前，深色=导入后；右侧数字为 Δ"
+  },
+  "summary": "达成指数下降 21.3 分（92.0 → 70.7）。拉分/需复查：学生报告_形式主义空表无实测数据.pdf、实验总结_表观繁荣只有结论无过程.pdf。另有 1 个文件被拒绝入库（不计入评分）。"
+}

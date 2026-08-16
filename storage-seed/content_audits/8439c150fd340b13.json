@@ -1,0 +1,31 @@
+{
+  "file_name": "实验02_超声波测距与滤波.pdf",
+  "path": "D:\\datawhale\\accreditation-agent\\storage\\course_packages\\CRS-3cf58abd45\\_default\\standards\\4.4.4\\实验02_超声波测距与滤波.pdf",
+  "extract": {
+    "path": "D:\\datawhale\\accreditation-agent\\storage\\course_packages\\CRS-3cf58abd45\\_default\\standards\\4.4.4\\实验02_超声波测距与滤波.pdf",
+    "file_name": "实验02_超声波测距与滤波.pdf",
+    "chars": 143,
+    "pages": 1,
+    "method": "pypdf",
+    "truncated": false,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 10,
+    "fluff_hits": 0,
+    "concrete_hits": 1,
+    "flags": [
+      "正文过短，信息量不足以支撑「材料完备」观感"
+    ],
+    "file_name": "实验02_超声波测距与滤波.pdf"
+  },
+  "ai": null,
+  "final_substance_score": 10,
+  "verdict": "仅启发式",
+  "red_flags": [
+    "正文过短，信息量不足以支撑「材料完备」观感"
+  ],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

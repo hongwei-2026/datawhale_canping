@@ -1,0 +1,31 @@
+{
+  "file_name": "研究能力佐证.txt",
+  "path": "D:\\datawhale\\accreditation-agent\\storage\\course_packages\\CRS-2211040ef2\\2024-2025-1\\standards\\4.3.4\\研究能力佐证.txt",
+  "extract": {
+    "path": "D:\\datawhale\\accreditation-agent\\storage\\course_packages\\CRS-2211040ef2\\2024-2025-1\\standards\\4.3.4\\研究能力佐证.txt",
+    "file_name": "研究能力佐证.txt",
+    "chars": 76,
+    "pages": 1,
+    "method": "plain",
+    "truncated": false,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 9,
+    "fluff_hits": 0,
+    "concrete_hits": 1,
+    "flags": [
+      "正文过短，信息量不足以支撑「材料完备」观感"
+    ],
+    "file_name": "研究能力佐证.txt"
+  },
+  "ai": null,
+  "final_substance_score": 9,
+  "verdict": "仅启发式",
+  "red_flags": [
+    "正文过短，信息量不足以支撑「材料完备」观感"
+  ],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

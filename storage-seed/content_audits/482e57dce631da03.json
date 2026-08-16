@@ -1,0 +1,27 @@
+{
+  "file_name": "Arduino串口通信实验指导书_20250329(1).pdf",
+  "path": "D:\\datawhale\\实验资料_extracted\\电子设计基础训练\\实验指导书\\Arduino串口通信实验指导书_20250329(1).pdf",
+  "extract": {
+    "path": "D:\\datawhale\\实验资料_extracted\\电子设计基础训练\\实验指导书\\Arduino串口通信实验指导书_20250329(1).pdf",
+    "file_name": "Arduino串口通信实验指导书_20250329(1).pdf",
+    "chars": 5902,
+    "pages": 14,
+    "method": "pypdf",
+    "truncated": false,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 80,
+    "fluff_hits": 0,
+    "concrete_hits": 75,
+    "flags": [],
+    "file_name": "Arduino串口通信实验指导书_20250329(1).pdf"
+  },
+  "ai": null,
+  "final_substance_score": 80,
+  "verdict": "仅启发式",
+  "red_flags": [],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

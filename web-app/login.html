@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>登录 · 工程教育认证支撑系统</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Han+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=auth-6" />
+</head>
+<body class="auth-body">
+  <div class="auth-shell">
+    <aside class="auth-hero">
+      <p class="eyebrow">CEEAA-2024 · 三端入口</p>
+      <h1>工程教育认证<br />支撑系统</h1>
+      <p class="auth-lead">账号由认证端统一导入。可用<strong>账号</strong>或<strong>教师号/学号</strong>登录；初始密码可在本页修改。</p>
+    </aside>
+
+    <main class="auth-card">
+      <div class="auth-tabs" role="tablist">
+        <button type="button" class="auth-tab active" data-panel="login" id="tabLogin">登录</button>
+        <button type="button" class="auth-tab" data-panel="password" id="tabPassword">修改密码</button>
+      </div>
+
+      <form id="loginForm" class="auth-form" autocomplete="on">
+        <label>账号 / 教师号 / 学号
+          <input name="username" required minlength="2" placeholder="请输入账号或教师号/学号" />
+        </label>
+        <label>密码
+          <input name="password" type="password" required minlength="6" placeholder="请输入密码" />
+        </label>
+        <p class="muted small" style="margin:0">账号与号段由认证端统一导入，不可自助注册。</p>
+        <p class="auth-err" id="loginErr" hidden></p>
+        <button type="submit" class="btn primary auth-submit">进入系统</button>
+      </form>
+
+      <form id="passwordForm" class="auth-form" hidden autocomplete="on">
+        <label>账号 / 教师号 / 学号
+          <input name="login_id" required minlength="2" placeholder="与登录相同，不可修改号段本身" />
+        </label>
+        <label>当前密码（初始密码）
+          <input name="old_password" type="password" required minlength="6" placeholder="导入时下发的初始密码" />
+        </label>
+        <label>新密码
+          <input name="new_password" type="password" required minlength="6" placeholder="至少 6 位" />
+        </label>
+        <label>确认新密码
+          <input name="new_password2" type="password" required minlength="6" />
+        </label>
+        <p class="muted small" style="margin:0">仅可改密码；账号、教师号、学号由学校统一发放，无法在此修改。</p>
+        <p class="auth-err" id="passwordErr" hidden></p>
+        <p class="ok" id="passwordOk" hidden style="margin:0;font-size:.9rem"></p>
+        <button type="submit" class="btn primary auth-submit">保存新密码</button>
+      </form>
+    </main>
+  </div>
+  <script src="/auth.js?v=auth-6"></script>
+</body>
+</html>

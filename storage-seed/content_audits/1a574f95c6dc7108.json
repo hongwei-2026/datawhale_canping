@@ -1,0 +1,27 @@
+{
+  "file_name": "单片机基础1_STM32介绍.pdf",
+  "path": "D:\\datawhale\\实验资料_extracted\\单片机基础\\实验指导书\\单片机基础1_STM32介绍.pdf",
+  "extract": {
+    "path": "D:\\datawhale\\实验资料_extracted\\单片机基础\\实验指导书\\单片机基础1_STM32介绍.pdf",
+    "file_name": "单片机基础1_STM32介绍.pdf",
+    "chars": 3285,
+    "pages": 28,
+    "method": "pypdf",
+    "truncated": false,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 64,
+    "fluff_hits": 0,
+    "concrete_hits": 3,
+    "flags": [],
+    "file_name": "单片机基础1_STM32介绍.pdf"
+  },
+  "ai": null,
+  "final_substance_score": 64,
+  "verdict": "仅启发式",
+  "red_flags": [],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

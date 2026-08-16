@@ -1,0 +1,16 @@
+{
+  "course_id": "demo_gap",
+  "name": "单片机原理实验（材料不完整示例）",
+  "course_type": "lab",
+  "total_credits": 160,
+  "practice_credits": 24,
+  "math_science_credits": 20,
+  "outcomes": [
+    {"key": "GO1", "clause_id": "4.3.1", "title": "工程知识"},
+    {"key": "GO4", "clause_id": "4.3.4", "title": "研究"},
+    {"key": "GO5", "clause_id": "4.3.5", "title": "使用现代工具"}
+  ],
+  "skills": [
+    {"key": "SK1", "title": "嵌入式调试"}
+  ]
+}

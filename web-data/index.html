@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>能力图谱可视化</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div>
+        <p class="eyebrow">工程认证智能体 · 数据底座</p>
+        <h1>数据库关系可视化</h1>
+      </div>
+      <div class="top-meta" id="statsBox">加载中…</div>
+    </header>
+
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-tab="pyramid">课程金字塔</button>
+      <button class="tab" data-tab="schema">库表设计</button>
+      <button class="tab" data-tab="courses">课程明细</button>
+      <button class="tab" data-tab="grs">毕业要求</button>
+      <button class="tab" data-tab="relations">关系列表</button>
+      <button class="tab" data-tab="artifacts">佐证文件</button>
+    </nav>
+
+    <div class="workspace" id="workspace">
+      <aside class="side" id="side"></aside>
+      <main class="main" id="main"><p class="muted">加载中…</p></main>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

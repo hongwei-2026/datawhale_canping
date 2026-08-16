@@ -1,0 +1,27 @@
+{
+  "file_name": "电子信息基础实验指导书-MIDI协议与Arduino编程.pdf",
+  "path": "D:\\datawhale\\实验资料_extracted\\电子信息基础实验\\实验指导书\\电子信息基础实验指导书-MIDI协议与Arduino编程.pdf",
+  "extract": {
+    "path": "D:\\datawhale\\实验资料_extracted\\电子信息基础实验\\实验指导书\\电子信息基础实验指导书-MIDI协议与Arduino编程.pdf",
+    "file_name": "电子信息基础实验指导书-MIDI协议与Arduino编程.pdf",
+    "chars": 5048,
+    "pages": 8,
+    "method": "pypdf",
+    "truncated": false,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 80,
+    "fluff_hits": 0,
+    "concrete_hits": 18,
+    "flags": [],
+    "file_name": "电子信息基础实验指导书-MIDI协议与Arduino编程.pdf"
+  },
+  "ai": null,
+  "final_substance_score": 80,
+  "verdict": "仅启发式",
+  "red_flags": [],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

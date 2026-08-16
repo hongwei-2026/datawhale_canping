@@ -1,0 +1,31 @@
+{
+  "file_name": "实验02_红外测距模块标定.pdf",
+  "path": "D:\\datawhale\\accreditation-agent\\storage\\course_packages\\CRS-2e010ffbc2\\2025-2026\\standards\\4.4.4\\实验02_红外测距模块标定.pdf",
+  "extract": {
+    "path": "D:\\datawhale\\accreditation-agent\\storage\\course_packages\\CRS-2e010ffbc2\\2025-2026\\standards\\4.4.4\\实验02_红外测距模块标定.pdf",
+    "file_name": "实验02_红外测距模块标定.pdf",
+    "chars": 100,
+    "pages": 1,
+    "method": "pypdf",
+    "truncated": false,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 18,
+    "fluff_hits": 0,
+    "concrete_hits": 2,
+    "flags": [
+      "正文过短，信息量不足以支撑「材料完备」观感"
+    ],
+    "file_name": "实验02_红外测距模块标定.pdf"
+  },
+  "ai": null,
+  "final_substance_score": 18,
+  "verdict": "仅启发式",
+  "red_flags": [
+    "正文过短，信息量不足以支撑「材料完备」观感"
+  ],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

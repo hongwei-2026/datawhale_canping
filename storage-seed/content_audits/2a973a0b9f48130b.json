@@ -1,0 +1,27 @@
+{
+  "file_name": "0-实验逻辑单元仿真-1.00.pdf",
+  "path": "D:\\datawhale\\实验资料_extracted\\FPGA基础\\FPGA实验指导书\\0-实验逻辑单元仿真-1.00.pdf",
+  "extract": {
+    "path": "D:\\datawhale\\实验资料_extracted\\FPGA基础\\FPGA实验指导书\\0-实验逻辑单元仿真-1.00.pdf",
+    "file_name": "0-实验逻辑单元仿真-1.00.pdf",
+    "chars": 10811,
+    "pages": 22,
+    "method": "pypdf",
+    "truncated": false,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 80,
+    "fluff_hits": 0,
+    "concrete_hits": 89,
+    "flags": [],
+    "file_name": "0-实验逻辑单元仿真-1.00.pdf"
+  },
+  "ai": null,
+  "final_substance_score": 80,
+  "verdict": "仅启发式",
+  "red_flags": [],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

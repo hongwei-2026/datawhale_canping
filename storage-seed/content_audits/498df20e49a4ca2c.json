@@ -1,0 +1,31 @@
+{
+  "file_name": "实验项目映射说明.txt",
+  "path": "D:\\datawhale\\accreditation-agent\\storage\\course_packages\\CRS-2211040ef2\\2025-2026\\standards\\4.4.4\\实验项目映射说明.txt",
+  "extract": {
+    "path": "D:\\datawhale\\accreditation-agent\\storage\\course_packages\\CRS-2211040ef2\\2025-2026\\standards\\4.4.4\\实验项目映射说明.txt",
+    "file_name": "实验项目映射说明.txt",
+    "chars": 56,
+    "pages": 1,
+    "method": "plain",
+    "truncated": false,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 1,
+    "fluff_hits": 0,
+    "concrete_hits": 0,
+    "flags": [
+      "正文过短，信息量不足以支撑「材料完备」观感"
+    ],
+    "file_name": "实验项目映射说明.txt"
+  },
+  "ai": null,
+  "final_substance_score": 1,
+  "verdict": "仅启发式",
+  "red_flags": [
+    "正文过短，信息量不足以支撑「材料完备」观感"
+  ],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

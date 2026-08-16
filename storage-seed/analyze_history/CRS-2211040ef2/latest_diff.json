@@ -1,0 +1,230 @@
+{
+  "before_id": "CRS-2211040ef2_20260725T012709Z_pre_supplement",
+  "after_id": "CRS-2211040ef2_20260725T012709Z_post_supplement",
+  "course_id": "CRS-2211040ef2",
+  "course_name": "传感器实验（测试·新建基线）",
+  "attainment": {
+    "before": 63.2,
+    "after": 63.2,
+    "delta": 0.0
+  },
+  "verdict": {
+    "before": "局部可支撑",
+    "after": "局部可支撑"
+  },
+  "files": {
+    "added": [
+      "简介.txt"
+    ],
+    "removed": [],
+    "batch_accepted": [
+      "简介.txt"
+    ],
+    "batch_rejected": [
+      "INDEX.txt"
+    ]
+  },
+  "clause_deltas": [
+    {
+      "clause_id": "4.1.3",
+      "title": "学习过程跟踪与形成性评价",
+      "before": 58.0,
+      "after": 58.0,
+      "delta": 0.0,
+      "direction": "flat",
+      "before_level": "E1",
+      "after_level": "E1",
+      "related_files": [
+        "简介.txt"
+      ],
+      "attribution": [
+        {
+          "file": "简介.txt",
+          "effect": "mapped",
+          "note": "已关联 4.1.3，但条款分未变（已有同类支撑，证据仍为 E1，新增文件未把等级推高，故分数持平）"
+        }
+      ],
+      "why": "已有同类支撑，证据仍为 E1，新增文件未把等级推高，故分数持平"
+    },
+    {
+      "clause_id": "4.3.4",
+      "title": "研究",
+      "before": 85.0,
+      "after": 85.0,
+      "delta": 0.0,
+      "direction": "flat",
+      "before_level": "E2",
+      "after_level": "E2",
+      "related_files": [],
+      "attribution": [],
+      "why": "本批材料未命中该条款"
+    },
+    {
+      "clause_id": "4.3.5",
+      "title": "使用现代工具",
+      "before": 80.0,
+      "after": 80.0,
+      "delta": 0.0,
+      "direction": "flat",
+      "before_level": "E2",
+      "after_level": "E2",
+      "related_files": [],
+      "attribution": [],
+      "why": "本批材料未命中该条款"
+    },
+    {
+      "clause_id": "4.4.1",
+      "title": "课程设置与支撑",
+      "before": 28.0,
+      "after": 28.0,
+      "delta": 0.0,
+      "direction": "flat",
+      "before_level": "E0",
+      "after_level": "E0",
+      "related_files": [],
+      "attribution": [],
+      "why": "本批材料未命中该条款"
+    },
+    {
+      "clause_id": "4.4.3",
+      "title": "计算、工程基础与专业类课程",
+      "before": 28.0,
+      "after": 28.0,
+      "delta": 0.0,
+      "direction": "flat",
+      "before_level": "E0",
+      "after_level": "E0",
+      "related_files": [],
+      "attribution": [],
+      "why": "本批材料未命中该条款"
+    },
+    {
+      "clause_id": "4.4.4",
+      "title": "工程实践与毕业设计（论文）",
+      "before": 92.0,
+      "after": 92.0,
+      "delta": 0.0,
+      "direction": "flat",
+      "before_level": "E2",
+      "after_level": "E2",
+      "related_files": [],
+      "attribution": [],
+      "why": "本批材料未命中该条款"
+    },
+    {
+      "clause_id": "4.6.1",
+      "title": "实验室及实习实训基地",
+      "before": 70.0,
+      "after": 70.0,
+      "delta": 0.0,
+      "direction": "flat",
+      "before_level": "E1",
+      "after_level": "E1",
+      "related_files": [],
+      "attribution": [],
+      "why": "本批材料未命中该条款"
+    },
+    {
+      "clause_id": "4.6.2",
+      "title": "学习条件与基础设施",
+      "before": 28.0,
+      "after": 28.0,
+      "delta": 0.0,
+      "direction": "flat",
+      "before_level": "E0",
+      "after_level": "E0",
+      "related_files": [],
+      "attribution": [],
+      "why": "本批材料未命中该条款"
+    },
+    {
+      "clause_id": "4.7.1",
+      "title": "教学过程质量监控与达成评价",
+      "before": 45.0,
+      "after": 45.0,
+      "delta": 0.0,
+      "direction": "flat",
+      "before_level": "E1",
+      "after_level": "E1",
+      "related_files": [
+        "简介.txt"
+      ],
+      "attribution": [
+        {
+          "file": "简介.txt",
+          "effect": "mapped",
+          "note": "已关联 4.7.1，但条款分未变（已有同类支撑，证据仍为 E1，新增文件未把等级推高，故分数持平）"
+        }
+      ],
+      "why": "已有同类支撑，证据仍为 E1，新增文件未把等级推高，故分数持平"
+    }
+  ],
+  "file_impacts": [
+    {
+      "file": "简介.txt",
+      "slot": "03_course",
+      "clause_id": null,
+      "hit_clauses": [
+        "4.1.3",
+        "4.7.1"
+      ],
+      "impacts": [
+        {
+          "clause_id": "4.1.3",
+          "delta": 0.0,
+          "direction": "flat",
+          "before": 58.0,
+          "after": 58.0
+        },
+        {
+          "clause_id": "4.7.1",
+          "delta": 0.0,
+          "direction": "flat",
+          "before": 45.0,
+          "after": 45.0
+        }
+      ],
+      "net_delta": 0,
+      "overall": "mapped",
+      "explain": "已关联 4.1.3、4.7.1，但对应条款分未变（常见原因：原课已有同类证据或仍停在 E1）"
+    }
+  ],
+  "impact_matrix": {
+    "cols": [
+      "4.1.3",
+      "4.3.4",
+      "4.3.5",
+      "4.4.1",
+      "4.4.3",
+      "4.4.4",
+      "4.6.1",
+      "4.6.2",
+      "4.7.1"
+    ],
+    "rows": [
+      "简介.txt"
+    ],
+    "cells": {
+      "简介.txt||4.1.3": "hit",
+      "简介.txt||4.7.1": "hit"
+    }
+  },
+  "likely_score_up_files": [],
+  "check_score_down_files": [],
+  "mapped_no_score_change": [
+    {
+      "file": "简介.txt",
+      "clause_id": "4.1.3,4.7.1",
+      "delta": 0,
+      "note": "已关联 4.1.3、4.7.1，但对应条款分未变（常见原因：原课已有同类证据或仍停在 E1）"
+    }
+  ],
+  "changed_clause_count": 0,
+  "legend": {
+    "up": "该文件命中的条款分数上升",
+    "down": "该文件命中的条款分数下降（需复查）",
+    "hit": "文件已关联该条款，但分数未变",
+    "bar": "双条对比：浅色=导入前，深色=导入后；右侧数字为 Δ"
+  },
+  "summary": "加权达成指数持平（63.2 → 63.2）。持平≠没有影响：下方「文件×条款」矩阵显示本批材料命中了哪些工程标准；若格子为「已关联」而分数未升，通常是同类证据已存在或仍停留在 E1。本批已关联标准但条款分未变的文件：简介.txt。另有 1 个文件被拒绝入库（不计入评分）。"
+}

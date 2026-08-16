@@ -1,0 +1,32 @@
+{
+  "file_name": "电子信息综合实验项目清单.docx",
+  "path": "D:\\datawhale\\实验资料_extracted\\电子信息综合实验\\电子信息综合实验项目清单.docx",
+  "extract": {
+    "path": "D:\\datawhale\\实验资料_extracted\\电子信息综合实验\\电子信息综合实验项目清单.docx",
+    "file_name": "电子信息综合实验项目清单.docx",
+    "chars": 0,
+    "pages": 0,
+    "method": "none",
+    "truncated": false,
+    "error": "unsupported_suffix:.docx"
+  },
+  "heuristic": {
+    "substance_score_heuristic": 0,
+    "fluff_hits": 0,
+    "concrete_hits": 0,
+    "flags": [
+      "正文过短，信息量不足以支撑「材料完备」观感"
+    ],
+    "file_name": "电子信息综合实验项目清单.docx"
+  },
+  "ai": null,
+  "final_substance_score": 0,
+  "verdict": "信息不足",
+  "red_flags": [
+    "正文过短，信息量不足以支撑「材料完备」观感",
+    "未能抽取正文，无法做内容质检（可能是扫描件，需 OCR）"
+  ],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

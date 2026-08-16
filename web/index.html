@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>工程认证标准浏览 · CEEAA-2024</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="brand">
+        <p class="brand-mark">工程认证智能体</p>
+        <h1>标准体系浏览</h1>
+      </div>
+      <div class="top-meta" id="topMeta">加载中…</div>
+    </header>
+
+    <nav class="tabs" id="tabs" aria-label="标准分类">
+      <button class="tab active" data-tab="clauses">标准条款</button>
+      <button class="tab" data-tab="terms">术语定义</button>
+      <button class="tab" data-tab="evidence">证据类型</button>
+      <button class="tab" data-tab="rules">判定规则</button>
+      <button class="tab" data-tab="weights">权重方案</button>
+    </nav>
+
+    <div class="workspace">
+      <aside class="side" id="sideNav"></aside>
+      <main class="main" id="mainView">
+        <p class="loading">正在读取标准数据…</p>
+      </main>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

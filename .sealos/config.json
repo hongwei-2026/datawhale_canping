@@ -1,0 +1,11 @@
+{
+  "port": 8767,
+  "start_command": "/app/entrypoint.sh",
+  "base_image": "python:3.11-slim-bookworm",
+  "env_overrides": {
+    "HOST": "0.0.0.0",
+    "PORT": "8767",
+    "PYTHONPATH": "src"
+  },
+  "notes": "Persist /app/storage via StatefulSet volumeClaimTemplates (1Gi). Optional AI keys: DEEPSEEK_API_KEY, MINIMAX_API_KEY."
+}

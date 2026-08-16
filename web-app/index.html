@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>工程教育认证支撑系统 · 实验教学能力图谱</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Han+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=tea-43" />
+</head>
+<body>
+  <div class="app">
+    <header class="top top-accred">
+      <div class="brand-block">
+        <p class="eyebrow">CEEAA-2024 · 认证端</p>
+        <h1>工程教育认证支撑系统</h1>
+        <p class="brand-sub">能力图谱 · 标准驱动诊断 · 持续改进闭环</p>
+      </div>
+      <div class="top-meta" id="statsBox">校验登录…</div>
+    </header>
+
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-mode="import">课程入库</button>
+      <button class="tab" data-mode="kg">能力图谱</button>
+      <button class="tab" data-mode="analyze">达成分析</button>
+      <button class="tab" data-mode="provenance">溯源</button>
+      <button class="tab" data-mode="users">课程与用户管理</button>
+      <button class="tab" data-mode="ledger">标准与台账</button>
+      <button class="tab" data-mode="handbook">使用说明</button>
+    </nav>
+
+    <div id="crumb" class="crumb" hidden></div>
+
+    <div class="workspace" id="workspace">
+      <aside class="side" id="side"></aside>
+      <main class="main" id="main"><p class="muted">加载中…</p></main>
+    </div>
+  </div>
+
+  <button type="button" class="agent-fab" id="agentFab" title="认证助手">助</button>
+  <div class="agent-panel" id="agentPanel">
+    <header class="agent-head">
+      <div>
+        <strong>认证助手</strong>
+        <span class="muted" id="agentCtxLabel">平时浏览无干扰；要提问时开「引用/框选」</span>
+      </div>
+      <button type="button" class="btn tip" id="agentClose" aria-label="收起">收起</button>
+    </header>
+    <div class="agent-refs" id="agentRefs"><span class="muted">未选择引用 — 打开「引用/框选模式」可连续多选</span></div>
+    <div class="agent-tools">
+      <button type="button" class="btn tip" id="agentBoxMode">引用/框选模式</button>
+      <button type="button" class="btn tip" id="agentClearRefs">清除引用</button>
+    </div>
+    <div class="agent-msgs" id="agentMsgs"></div>
+    <div class="agent-quick" id="agentQuick"></div>
+    <form class="agent-input" id="agentForm">
+      <input id="agentInput" type="text" placeholder="基于已选结果提问…" autocomplete="off" />
+      <button type="submit" class="btn primary">发送</button>
+    </form>
+  </div>
+  <div id="agentMarquee" class="agent-marquee"></div>
+
+  <script src="/handbook.js?v=hb-3"></script>
+  <script src="/app.js?v=tea-42"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "file_name": "电子信息综合实验指导书-毫米波雷达智能感知实验.pdf",
+  "path": "D:\\datawhale\\实验资料_extracted\\电子信息综合实验\\实验指导书\\电子信息综合实验指导书-毫米波雷达智能感知实验.pdf",
+  "extract": {
+    "path": "D:\\datawhale\\实验资料_extracted\\电子信息综合实验\\实验指导书\\电子信息综合实验指导书-毫米波雷达智能感知实验.pdf",
+    "file_name": "电子信息综合实验指导书-毫米波雷达智能感知实验.pdf",
+    "chars": 32158,
+    "pages": 96,
+    "method": "pypdf",
+    "truncated": true,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 80,
+    "fluff_hits": 0,
+    "concrete_hits": 13,
+    "flags": [],
+    "file_name": "电子信息综合实验指导书-毫米波雷达智能感知实验.pdf"
+  },
+  "ai": null,
+  "final_substance_score": 80,
+  "verdict": "仅启发式",
+  "red_flags": [],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

@@ -1,0 +1,32 @@
+{
+  "file_name": "电子电路2实验手册.pdf",
+  "path": "D:\\datawhale\\实验资料_extracted\\电子电路2\\电子电路2实验手册.pdf",
+  "extract": {
+    "path": "D:\\datawhale\\实验资料_extracted\\电子电路2\\电子电路2实验手册.pdf",
+    "file_name": "电子电路2实验手册.pdf",
+    "chars": 0,
+    "pages": 42,
+    "method": "pypdf",
+    "truncated": false,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 0,
+    "fluff_hits": 0,
+    "concrete_hits": 0,
+    "flags": [
+      "正文过短，信息量不足以支撑「材料完备」观感"
+    ],
+    "file_name": "电子电路2实验手册.pdf"
+  },
+  "ai": null,
+  "final_substance_score": 0,
+  "verdict": "信息不足",
+  "red_flags": [
+    "正文过短，信息量不足以支撑「材料完备」观感",
+    "未能抽取正文，无法做内容质检（可能是扫描件，需 OCR）"
+  ],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

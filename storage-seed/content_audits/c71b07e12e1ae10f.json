@@ -1,0 +1,27 @@
+{
+  "file_name": "数字信号处理硬件实验.pdf",
+  "path": "D:\\datawhale\\实验资料_extracted\\数字信号处理\\数字信号处理硬件实验.pdf",
+  "extract": {
+    "path": "D:\\datawhale\\实验资料_extracted\\数字信号处理\\数字信号处理硬件实验.pdf",
+    "file_name": "数字信号处理硬件实验.pdf",
+    "chars": 16790,
+    "pages": 93,
+    "method": "pypdf",
+    "truncated": true,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 80,
+    "fluff_hits": 0,
+    "concrete_hits": 77,
+    "flags": [],
+    "file_name": "数字信号处理硬件实验.pdf"
+  },
+  "ai": null,
+  "final_substance_score": 80,
+  "verdict": "仅启发式",
+  "red_flags": [],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

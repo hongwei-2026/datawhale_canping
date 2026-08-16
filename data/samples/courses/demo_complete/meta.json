@@ -1,0 +1,26 @@
+{
+  "course_id": "demo_complete",
+  "name": "数字电路实验",
+  "course_type": "lab",
+  "total_credits": 160,
+  "practice_credits": 36,
+  "math_science_credits": 28,
+  "outcomes": [
+    {"key": "GO1", "clause_id": "4.3.1", "title": "工程知识"},
+    {"key": "GO2", "clause_id": "4.3.2", "title": "问题分析"},
+    {"key": "GO3", "clause_id": "4.3.3", "title": "设计/开发解决方案"},
+    {"key": "GO4", "clause_id": "4.3.4", "title": "研究"},
+    {"key": "GO5", "clause_id": "4.3.5", "title": "使用现代工具"},
+    {"key": "GO6", "clause_id": "4.3.6", "title": "工程与可持续发展"},
+    {"key": "GO7", "clause_id": "4.3.7", "title": "工程伦理和职业规范"},
+    {"key": "GO8", "clause_id": "4.3.8", "title": "个人与团队"},
+    {"key": "GO9", "clause_id": "4.3.9", "title": "沟通"},
+    {"key": "GO10", "clause_id": "4.3.10", "title": "项目管理"},
+    {"key": "GO11", "clause_id": "4.3.11", "title": "终身学习"}
+  ],
+  "skills": [
+    {"key": "SK1", "title": "电路搭建与测试"},
+    {"key": "SK2", "title": "实验数据分析"},
+    {"key": "SK3", "title": "仿真工具使用"}
+  ]
+}

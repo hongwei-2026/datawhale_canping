@@ -1,0 +1,95 @@
+{
+  "version": "CEEAA-2024",
+  "rules": [
+    {
+      "rule_id": "EXP-01",
+      "bind_clauses": ["4.4.4"],
+      "rule_type": "R-EXIST",
+      "expression": "practice_course_has_experiments",
+      "severity": "不合规",
+      "title": "实践类课程须有实验项目",
+      "suggestion": "请在「04_experiments」下补充至少一个实验项目，并提供实验指导材料。"
+    },
+    {
+      "rule_id": "EXP-02",
+      "bind_clauses": ["4.3", "4.4.1"],
+      "rule_type": "R-LINK",
+      "expression": "experiments_mapped_to_outcomes",
+      "severity": "不合规",
+      "title": "实验项目须映射毕业要求",
+      "suggestion": "请在 links.json 中为每个实验项目建立到毕业要求指标点的映射关系。"
+    },
+    {
+      "rule_id": "EXP-03",
+      "bind_clauses": ["4.3.4"],
+      "rule_type": "R-EXIST",
+      "expression": "research_outcome_has_lab_materials",
+      "severity": "弱支撑",
+      "title": "「研究」支撑须有实验方法材料",
+      "suggestion": "映射到 4.3.4 的实验项目应提供实验指导书或数据采集与分析说明。"
+    },
+    {
+      "rule_id": "EXP-04",
+      "bind_clauses": ["4.3.5"],
+      "rule_type": "R-EXIST",
+      "expression": "tool_outcome_has_resources",
+      "severity": "弱支撑",
+      "title": "「现代工具」支撑须有工具资源",
+      "suggestion": "映射到 4.3.5 的课程/实验应在教学资源中登记仪器、软件或仿真工具。"
+    },
+    {
+      "rule_id": "EXP-05",
+      "bind_clauses": ["4.6.1"],
+      "rule_type": "R-EXIST",
+      "expression": "experiments_have_lab_support",
+      "severity": "材料缺口",
+      "title": "有实验须有实验室/安全证据",
+      "suggestion": "请补充实验室/设备说明或安全管理制度等支撑材料。"
+    },
+    {
+      "rule_id": "EXP-06",
+      "bind_clauses": ["4.7.1"],
+      "rule_type": "R-EXIST",
+      "expression": "course_goals_have_assessment",
+      "severity": "机制不完整",
+      "title": "有课程目标须有达成评价",
+      "suggestion": "请补充课程目标达成评价方法或评价数据文件。"
+    },
+    {
+      "rule_id": "EXP-07",
+      "bind_clauses": ["4.1.3", "4.7.1"],
+      "rule_type": "R-EXIST",
+      "expression": "has_process_evidence",
+      "severity": "达成证据不足",
+      "title": "须有过程性学习证据",
+      "suggestion": "请在「07_assignments」中补充学生实验报告或过程性作业样本。"
+    },
+    {
+      "rule_id": "EXP-08",
+      "bind_clauses": ["4.4.4"],
+      "rule_type": "R-RATIO",
+      "expression": "practice_credit_ratio_ge_20",
+      "severity": "不合规",
+      "title": "实践教学学分占比≥20%",
+      "suggestion": "请提高工程实践与毕业设计（论文）学分占比至至少总学分的20%。"
+    },
+    {
+      "rule_id": "EXP-09",
+      "bind_clauses": ["4.4.2"],
+      "rule_type": "R-RATIO",
+      "expression": "math_science_credit_ratio_ge_15",
+      "severity": "不合规",
+      "title": "数理类学分占比≥15%",
+      "suggestion": "请提高数学与自然科学类课程学分占比至至少总学分的15%。"
+    },
+    {
+      "rule_id": "EXP-10",
+      "bind_clauses": ["4.3"],
+      "rule_type": "R-COVER",
+      "expression": "outcomes_cover_all_11",
+      "severity": "不合规",
+      "title": "毕业要求须覆盖4.3.1-4.3.11",
+      "suggestion": "请补全缺失的毕业要求条款，确保11条全部覆盖。"
+    }
+  ]
+}

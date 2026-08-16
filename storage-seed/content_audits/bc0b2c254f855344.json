@@ -1,0 +1,31 @@
+{
+  "file_name": "实验室设备与安全须知_单片机补充.pdf",
+  "path": "D:\\datawhale\\accreditation-agent\\storage\\course_packages\\CRS-515d7832ac\\2025-2026\\standards\\4.4.4\\实验室设备与安全须知_单片机补充.pdf",
+  "extract": {
+    "path": "D:\\datawhale\\accreditation-agent\\storage\\course_packages\\CRS-515d7832ac\\2025-2026\\standards\\4.4.4\\实验室设备与安全须知_单片机补充.pdf",
+    "file_name": "实验室设备与安全须知_单片机补充.pdf",
+    "chars": 161,
+    "pages": 1,
+    "method": "pypdf",
+    "truncated": false,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 3,
+    "fluff_hits": 0,
+    "concrete_hits": 0,
+    "flags": [
+      "正文过短，信息量不足以支撑「材料完备」观感"
+    ],
+    "file_name": "实验室设备与安全须知_单片机补充.pdf"
+  },
+  "ai": null,
+  "final_substance_score": 3,
+  "verdict": "仅启发式",
+  "red_flags": [
+    "正文过短，信息量不足以支撑「材料完备」观感"
+  ],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

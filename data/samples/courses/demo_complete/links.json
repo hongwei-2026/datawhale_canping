@@ -1,0 +1,11 @@
+{
+  "links": [
+    {"from_type": "experiment", "from_key": "exp_01", "to_type": "outcome", "to_key": "GO4", "link_type": "supports"},
+    {"from_type": "experiment", "from_key": "exp_01", "to_type": "outcome", "to_key": "GO1", "link_type": "supports"},
+    {"from_type": "experiment", "from_key": "exp_02", "to_type": "outcome", "to_key": "GO5", "link_type": "supports"},
+    {"from_type": "experiment", "from_key": "exp_02", "to_type": "outcome", "to_key": "GO4", "link_type": "supports"},
+    {"from_type": "skill", "from_key": "SK1", "to_type": "outcome", "to_key": "GO1", "link_type": "supports"},
+    {"from_type": "skill", "from_key": "SK2", "to_type": "outcome", "to_key": "GO4", "link_type": "supports"},
+    {"from_type": "skill", "from_key": "SK3", "to_type": "outcome", "to_key": "GO5", "link_type": "supports"}
+  ]
+}

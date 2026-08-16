@@ -1,0 +1,31 @@
+{
+  "file_name": "实验01_光电二极管特性测试.pdf",
+  "path": "D:\\datawhale\\accreditation-agent\\storage\\course_packages\\CRS-2e010ffbc2\\2025-2026\\standards\\4.4.4\\实验01_光电二极管特性测试.pdf",
+  "extract": {
+    "path": "D:\\datawhale\\accreditation-agent\\storage\\course_packages\\CRS-2e010ffbc2\\2025-2026\\standards\\4.4.4\\实验01_光电二极管特性测试.pdf",
+    "file_name": "实验01_光电二极管特性测试.pdf",
+    "chars": 163,
+    "pages": 1,
+    "method": "pypdf",
+    "truncated": false,
+    "error": null
+  },
+  "heuristic": {
+    "substance_score_heuristic": 35,
+    "fluff_hits": 0,
+    "concrete_hits": 4,
+    "flags": [
+      "正文过短，信息量不足以支撑「材料完备」观感"
+    ],
+    "file_name": "实验01_光电二极管特性测试.pdf"
+  },
+  "ai": null,
+  "final_substance_score": 35,
+  "verdict": "仅启发式",
+  "red_flags": [
+    "正文过短，信息量不足以支撑「材料完备」观感"
+  ],
+  "optimize": [],
+  "evidence_quotes": [],
+  "clause_fit": {}
+}

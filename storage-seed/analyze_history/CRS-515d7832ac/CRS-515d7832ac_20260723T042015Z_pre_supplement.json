@@ -1,0 +1,204 @@
+{
+  "snapshot_id": "CRS-515d7832ac_20260723T042015Z_pre_supplement",
+  "ts": "2026-07-23T04:20:15.476726+00:00",
+  "trigger": "pre_supplement",
+  "course_id": "CRS-515d7832ac",
+  "course_name": "单片机基础",
+  "attainment_index": 83.6,
+  "verdict": "局部可支撑",
+  "headline": "《单片机基础》部分条款具备达成证据（E2×5），同时仍有 1 项不足；整体属「局部可支撑、尚未全面可判定达成」。",
+  "counts": {
+    "E0": 0,
+    "E1": 1,
+    "E2": 5,
+    "in_scope": 6,
+    "out_of_scope": 0
+  },
+  "indicators": [
+    {
+      "clause_id": "4.3.4",
+      "title": "研究",
+      "score": 88.0,
+      "evidence_level": "E2",
+      "verdict": null,
+      "headline": "映射实验 9 个且具备方法类材料；已有学生产出，可作达成证据讨论。"
+    },
+    {
+      "clause_id": "4.3.5",
+      "title": "使用现代工具",
+      "score": 84.0,
+      "evidence_level": "E2",
+      "verdict": null,
+      "headline": "工具资源 3、映射实验 9；证据等级 E2（可谈达成证据）。"
+    },
+    {
+      "clause_id": "4.4.4",
+      "title": "工程实践与毕业设计（论文）",
+      "score": 92.0,
+      "evidence_level": "E2",
+      "verdict": null,
+      "headline": "本课有 9 个实验项目，对 4.4.4 具备教学载体；已有过程或评价证据，可进一步谈达成。"
+    },
+    {
+      "clause_id": "4.6.1",
+      "title": "实验室及实习实训基地",
+      "score": 70.0,
+      "evidence_level": "E1",
+      "verdict": null,
+      "headline": "有实验且登记了 3 项资源，可作实验室条件支撑诊断（未到完整制度证据仍为 E1）。"
+    },
+    {
+      "clause_id": "4.7.1",
+      "title": "教学过程质量监控与达成评价",
+      "score": 78.0,
+      "evidence_level": "E2",
+      "verdict": null,
+      "headline": "已有评价方案 1 份；证据等级 E2。"
+    },
+    {
+      "clause_id": "4.1.3",
+      "title": "学习过程跟踪与形成性评价",
+      "score": 75.0,
+      "evidence_level": "E2",
+      "verdict": null,
+      "headline": "过程证据：学生产出 1，评价方案 1；等级 E2。"
+    }
+  ],
+  "files": [
+    {
+      "name": "单片机基础1_STM32介绍.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础2-GPIO与中断.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础3-定时器呼吸灯与PWM控制电机.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础4-串口通信实验.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础5-定时器输入捕获-电机转速测量与超声波测距.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础6-ADC采样与光电循迹实验.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础7-姿态传感器MPU6050实验.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础8 颜色传感器TCS3472实验.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础[B020012005]-教学大纲.pdf",
+      "evidence_code": "E-4.1"
+    },
+    {
+      "name": "特级自动驾驶小车记录与评分表.pdf",
+      "evidence_code": "E-ASSIGN"
+    },
+    {
+      "name": "自动驾驶小车记录与评分表.pdf",
+      "evidence_code": "E-ASSIGN"
+    },
+    {
+      "name": "高级自动驾驶小车记录与评分表.pdf",
+      "evidence_code": "E-ASSIGN"
+    },
+    {
+      "name": "形成性评价评分表_单片机.pdf",
+      "evidence_code": "E-ASSIGN"
+    },
+    {
+      "name": "形成性评价评分表_单片机.pdf",
+      "evidence_code": "E-4.1"
+    },
+    {
+      "name": "补充_GPIO中断与示波器记录.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础6-ADC采样与光电循迹实验.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础5-定时器输入捕获-电机转速测量与超声波测距.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础2-GPIO与中断.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础3-定时器呼吸灯与PWM控制电机.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础7-姿态传感器MPU6050实验.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础1_STM32介绍.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "补充_GPIO中断与示波器记录.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础8 颜色传感器TCS3472实验.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    },
+    {
+      "name": "单片机基础4-串口通信实验.pdf",
+      "evidence_code": "E-LAB-GUIDE"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "EXP-9d2adcd06f",
+      "label": "E01 STM32介绍"
+    },
+    {
+      "id": "EXP-acbdd370d7",
+      "label": "E01 exp_01_补充_GPIO中断与示波器记录"
+    },
+    {
+      "id": "EXP-6fca1520bd",
+      "label": "E02 GPIO与中断"
+    },
+    {
+      "id": "EXP-80e6e183a4",
+      "label": "E03 定时器呼吸灯与PWM控制电机"
+    },
+    {
+      "id": "EXP-d79a5778dd",
+      "label": "E04 串口通信实验"
+    },
+    {
+      "id": "EXP-66a4e7bd44",
+      "label": "E05 定时器输入捕获-电机转速测量与超声波测距"
+    },
+    {
+      "id": "EXP-338bf9a5dc",
+      "label": "E06 ADC采样与光电循迹实验"
+    },
+    {
+      "id": "EXP-856eb35075",
+      "label": "E07 姿态传感器MPU6050实验"
+    },
+    {
+      "id": "EXP-c410caa24e",
+      "label": "E08 8 颜色传感器TCS3472实验"
+    }
+  ],
+  "batch": {}
+}
